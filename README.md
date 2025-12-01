@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi%20There!%20👋&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+</div>er&text=Hi%20There!%20👋&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
 </div>
 
 <div align="center">
@@ -112,11 +114,8 @@ const nganhaaa = {
 
 <div align="center">
   
-### 💭 Quote of the Day
+### 💭 Random Dev Quote
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🐍 Watch Snake Eat My Contributions!
-![Snake animation](https://raw.githubusercontent.com/nganhaaa/nganhaaa/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
@@ -124,11 +123,9 @@ const nganhaaa = {
 
 <div align="center">
   
-### 👀 Profile Views
-![Profile Views](https://komarev.com/ghpvc/?username=nganhaaa&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=nganhaaa&color=blueviolet&style=flat-square)
 
-### ⭐ Show Some Love!
-If you like my work, consider giving a ⭐ to my repositories!
+**⭐ Thanks for visiting! ⭐**
 
 </div>
 
